@@ -1,2 +1,2 @@
 # template-splicer-core
-Core stack-based bytecode VM, streaming byte splicer, and TSBC binary format for template-splicer
+Streaming template splicing engine for Java: AOT-compiled bytecode, stack-based VM, low-allocation runtime
